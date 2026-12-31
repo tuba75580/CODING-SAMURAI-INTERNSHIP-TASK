@@ -57,4 +57,4 @@ The Jupyter Notebook and relevant project resources are included in this reposit
 
 **Internship:** Coding Samurai – Task 2
 
-**Author:** [Your Name]
+**Author:** Tuba Khan
